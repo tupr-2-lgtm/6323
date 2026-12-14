@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>เกี่ยวกับฉัน | Portfolio ณัฐธิดา สุขใจ</title>
+  <!-- ระบบสำรองรูป: ถ้ารูปใดโหลดไม่ได้ จะแสดงภาพพื้นหลังไล่สีแทน (ไม่มีรูปแตก) -->
+  <script>
+    document.addEventListener('error', function (e) {
+      var t = e.target;
+      if (t && t.tagName === 'IMG' && !t.dataset.fb) {
+        t.dataset.fb = '1';
+        var svg = '<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#87CEEB"/><stop offset="1" stop-color="#9370DB"/></linearGradient></defs><rect width="800" height="600" fill="url(#g)"/><text x="50%" y="50%" fill="white" font-size="36" font-family="sans-serif" text-anchor="middle">Image</text></svg>';
+        t.src = 'data:image/svg+xml;utf8,' + encodeURIComponent(svg);
+      }
+    }, true);
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: { extend: {
+        colors: { 'brand-sky': '#87CEEB', 'brand-purple': '#9370DB', 'brand-purple-dark': '#6A4BC4' },
+        fontFamily: { sans: ['Prompt', 'Noto Sans Thai', 'sans-serif'] }
+      } }
+    }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="font-sans text-slate-700 bg-slate-50 flex flex-col min-h-screen">
+
+  <!-- ===== NAVBAR (เหมือนกันทุกหน้า) ===== -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-sky-100">
+    <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="index.html" class="font-bold text-lg text-brand-purple-dark"><i class="fa-solid fa-graduation-cap text-brand-sky mr-2"></i>ณัฐธิดา Portfolio</a>
+      <button id="menuBtn" class="md:hidden text-2xl text-brand-purple-dark" aria-label="เปิดเมนู"><i class="fa-solid fa-bars"></i></button>
+      <ul id="menu" class="hidden md:flex items-center gap-6 text-sm absolute md:static top-16 left-0 right-0 bg-white md:bg-transparent flex-col md:flex-row p-4 md:p-0 border-b md:border-0 border-sky-100">
+        <li><a href="index.html" class="py-1 text-slate-600 hover:text-brand-purple-dark">หน้าแรก</a></li>
+        <li><a href="about.html" class="py-1 text-brand-purple-dark font-semibold border-b-2 border-brand-purple">เกี่ยวกับฉัน</a></li>
+        <li><a href="projects.html" class="py-1 text-slate-600 hover:text-brand-purple-dark">ผลงาน</a></li>
+        <li><a href="activities.html" class="py-1 text-slate-600 hover:text-brand-purple-dark">กิจกรรม &amp; เกียรติบัตร</a></li>
+        <li><a href="contact.html" class="py-1 text-slate-600 hover:text-brand-purple-dark">ติดต่อ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="flex-1">
+    <section class="bg-gradient-to-br from-brand-sky/40 to-brand-purple/30 py-12 text-center">
+      <h1 class="text-3xl md:text-4xl font-bold text-slate-800">เกี่ยวกับฉัน</h1>
+      <p class="text-slate-600 mt-2">รู้จักตัวตน การเรียน และเป้าหมายของฉันให้มากขึ้น</p>
+    </section>
+
+    <!-- ===== ประวัติ ===== -->
+    <section class="max-w-6xl mx-auto px-4 py-14 grid md:grid-cols-5 gap-10 items-start">
+      <div class="md:col-span-2">
+        <!-- เปลี่ยนเป็นรูปถ่ายของคุณหรือรูปบรรยากาศการเรียน: images/about.jpg -->
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80" alt="บรรยากาศการเรียน" class="w-full aspect-square object-cover rounded-2xl shadow-lg">
+      </div>
+      <div class="md:col-span-3 space-y-8">
+        <div>
+          <h2 class="text-xl font-bold text-brand-purple-dark mb-3"><i class="fa-solid fa-user mr-2 text-brand-sky"></i>ประวัติส่วนตัว</h2>
+          <ul class="grid sm:grid-cols-2 gap-x-6 gap-y-2 text-sm">
+            <li><span class="text-slate-500">ชื่อ-นามสกุล:</span> ณัฐธิดา สุขใจ</li>
+            <li><span class="text-slate-500">ชื่อเล่น:</span> ใบบัว</li>
+            <li><span class="text-slate-500">วันเกิด:</span> 14 มีนาคม 2551</li>
+            <li><span class="text-slate-500">ภูมิลำเนา:</span> กรุงเทพมหานคร</li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="text-xl font-bold text-brand-purple-dark mb-3"><i class="fa-solid fa-school mr-2 text-brand-sky"></i>ข้อมูลการศึกษา</h2>
+          <div class="bg-white rounded-xl p-5 shadow-sm border-l-4 border-brand-purple">
+            <p class="font-semibold">โรงเรียนสาธิตตัวอย่างวิทยา</p>
+            <p class="text-sm text-slate-500">ม.4 - ม.6 แผนการเรียนวิทย์-คณิต (2567 - 2569)</p>
+            <p class="mt-3 text-sm">เกรดเฉลี่ยสะสม (GPAX): <span class="inline-block ml-1 px-3 py-1 rounded-full bg-brand-purple text-white font-semibold">3.85</span></p>
+          </div>
+        </div>
+
+        <div>
+          <h2 class="text-xl font-bold text-brand-purple-dark mb-3"><i class="fa-solid fa-pen-nib mr-2 text-brand-sky"></i>Statement of Purpose</h2>
+          <div class="bg-white rounded-xl p-5 shadow-sm text-sm leading-relaxed space-y-3">
+            <p>ฉันหลงใหลการใช้เทคโนโลยีแก้ปัญหาใกล้ตัวมาตั้งแต่ ม.2 เมื่อได้เขียนโปรแกรมแรกเพื่อช่วยคุณครูจัดตารางสอบ จากนั้นจึงสนใจด้านวิศวกรรมคอมพิวเตอร์อย่างจริงจัง</p>
+            <p>ฉันเลือกเรียนคณะวิศวกรรมศาสตร์ สาขาวิศวกรรมคอมพิวเตอร์ เพราะอยากพัฒนาระบบที่ช่วยให้การเรียนรู้เข้าถึงทุกคนได้ง่ายขึ้น และเชื่อว่าความรู้เชิงลึกด้านอัลกอริทึมและระบบจะช่วยให้ฉันสร้างผลงานที่เกิดประโยชน์จริงต่อสังคม</p>
+            <p class="text-xs text-slate-400">* ข้อความตัวอย่าง กรุณาแก้ไขเป็นเรื่องราวของคุณเอง</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ทักษะ ===== -->
+    <section class="bg-white py-14">
+      <div class="max-w-6xl mx-auto px-4">
+        <div class="text-center mb-10">
+          <h2 class="text-2xl md:text-3xl font-bold text-slate-800">ทักษะความสามารถ</h2>
+          <div class="w-16 h-1 bg-gradient-to-r from-brand-sky to-brand-purple rounded mx-auto mt-3"></div>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-5">
+          <div class="text-center p-6 rounded-2xl bg-brand-sky/20 hover:-translate-y-1 transition">
+            <i class="fa-solid fa-code text-3xl text-brand-purple-dark"></i>
+            <p class="mt-3 font-semibold">การเขียนโปรแกรม</p><p class="text-xs text-slate-500">Python, HTML/CSS, JavaScript</p>
+          </div>
+          <div class="text-center p-6 rounded-2xl bg-brand-purple/15 hover:-translate-y-1 transition">
+            <i class="fa-solid fa-flask text-3xl text-brand-purple-dark"></i>
+            <p class="mt-3 font-semibold">วิทยาศาสตร์</p><p class="text-xs text-slate-500">ออกแบบการทดลอง วิเคราะห์ข้อมูล</p>
+          </div>
+          <div class="text-center p-6 rounded-2xl bg-brand-sky/20 hover:-translate-y-1 transition">
+            <i class="fa-solid fa-language text-3xl text-brand-purple-dark"></i>
+            <p class="mt-3 font-semibold">ภาษาอังกฤษ</p><p class="text-xs text-slate-500">IELTS 6.5 (ตัวอย่าง)</p>
+          </div>
+          <div class="text-center p-6 rounded-2xl bg-brand-purple/15 hover:-translate-y-1 transition">
+            <i class="fa-solid fa-people-group text-3xl text-brand-purple-dark"></i>
+            <p class="mt-3 font-semibold">การทำงานเป็นทีม</p><p class="text-xs text-slate-500">ภาวะผู้นำ การสื่อสาร</p>
+          </div>
+          <div class="text-center p-6 rounded-2xl bg-brand-purple/15 hover:-translate-y-1 transition">
+            <i class="fa-solid fa-palette text-3xl text-brand-purple-dark"></i>
+            <p class="mt-3 font-semibold">ออกแบบกราฟิก</p><p class="text-xs text-slate-500">Canva, Figma</p>
+          </div>
+          <div class="text-center p-6 rounded-2xl bg-brand-sky/20 hover:-translate-y-1 transition">
+            <i class="fa-solid fa-calculator text-3xl text-brand-purple-dark"></i>
+            <p class="mt-3 font-semibold">คณิตศาสตร์</p><p class="text-xs text-slate-500">แคลคูลัส สถิติ ตรรกศาสตร์</p>
+          </div>
+          <div class="text-center p-6 rounded-2xl bg-brand-sky/20 hover:-translate-y-1 transition">
+            <i class="fa-solid fa-microphone-lines text-3xl text-brand-purple-dark"></i>
+            <p class="mt-3 font-semibold">การนำเสนอ</p><p class="text-xs text-slate-500">พูดต่อหน้าสาธารณชน</p>
+          </div>
+          <div class="text-center p-6 rounded-2xl bg-brand-purple/15 hover:-translate-y-1 transition">
+            <i class="fa-solid fa-lightbulb text-3xl text-brand-purple-dark"></i>
+            <p class="mt-3 font-semibold">แก้ปัญหา</p><p class="text-xs text-slate-500">คิดวิเคราะห์ คิดสร้างสรรค์</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER (เหมือนกันทุกหน้า) ===== -->
+  <footer class="bg-gradient-to-r from-brand-purple-dark to-brand-purple text-white mt-auto">
+    <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row items-center justify-between gap-4 text-sm">
+      <p>&copy; 2026 ณัฐธิดา สุขใจ | Student Portfolio</p>
+      <div class="flex gap-4 text-lg">
+        <a href="contact.html" aria-label="อีเมล"><i class="fa-solid fa-envelope"></i></a>
+        <a href="contact.html" aria-label="Line"><i class="fa-brands fa-line"></i></a>
+        <a href="contact.html" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('menuBtn').addEventListener('click', function () {
+      document.getElementById('menu').classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>

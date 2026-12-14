@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ติดต่อ | Portfolio ณัฐธิดา สุขใจ</title>
+  <!-- ระบบสำรองรูป: ถ้ารูปใดโหลดไม่ได้ จะแสดงภาพพื้นหลังไล่สีแทน (ไม่มีรูปแตก) -->
+  <script>
+    document.addEventListener('error', function (e) {
+      var t = e.target;
+      if (t && t.tagName === 'IMG' && !t.dataset.fb) {
+        t.dataset.fb = '1';
+        var svg = '<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#87CEEB"/><stop offset="1" stop-color="#9370DB"/></linearGradient></defs><rect width="800" height="600" fill="url(#g)"/><text x="50%" y="50%" fill="white" font-size="36" font-family="sans-serif" text-anchor="middle">Image</text></svg>';
+        t.src = 'data:image/svg+xml;utf8,' + encodeURIComponent(svg);
+      }
+    }, true);
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: { extend: {
+        colors: { 'brand-sky': '#87CEEB', 'brand-purple': '#9370DB', 'brand-purple-dark': '#6A4BC4' },
+        fontFamily: { sans: ['Prompt', 'Noto Sans Thai', 'sans-serif'] }
+      } }
+    }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="font-sans text-slate-700 bg-slate-50 flex flex-col min-h-screen">
+
+  <!-- ===== NAVBAR (เหมือนกันทุกหน้า) ===== -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-sky-100">
+    <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="index.html" class="font-bold text-lg text-brand-purple-dark"><i class="fa-solid fa-graduation-cap text-brand-sky mr-2"></i>ณัฐธิดา Portfolio</a>
+      <button id="menuBtn" class="md:hidden text-2xl text-brand-purple-dark" aria-label="เปิดเมนู"><i class="fa-solid fa-bars"></i></button>
+      <ul id="menu" class="hidden md:flex items-center gap-6 text-sm absolute md:static top-16 left-0 right-0 bg-white md:bg-transparent flex-col md:flex-row p-4 md:p-0 border-b md:border-0 border-sky-100">
+        <li><a href="index.html" class="py-1 text-slate-600 hover:text-brand-purple-dark">หน้าแรก</a></li>
+        <li><a href="about.html" class="py-1 text-slate-600 hover:text-brand-purple-dark">เกี่ยวกับฉัน</a></li>
+        <li><a href="projects.html" class="py-1 text-slate-600 hover:text-brand-purple-dark">ผลงาน</a></li>
+        <li><a href="activities.html" class="py-1 text-slate-600 hover:text-brand-purple-dark">กิจกรรม &amp; เกียรติบัตร</a></li>
+        <li><a href="contact.html" class="py-1 text-brand-purple-dark font-semibold border-b-2 border-brand-purple">ติดต่อ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="flex-1">
+    <section class="bg-gradient-to-br from-brand-sky/40 to-brand-purple/30 py-12 text-center">
+      <h1 class="text-3xl md:text-4xl font-bold text-slate-800">ติดต่อฉัน</h1>
+      <p class="text-slate-600 mt-2">ยินดีตอบทุกคำถามและพร้อมให้ข้อมูลเพิ่มเติม</p>
+    </section>
+
+    <section class="max-w-6xl mx-auto px-4 py-14 grid md:grid-cols-2 gap-10">
+      <!-- ช่องทางติดต่อ -->
+      <div>
+        <h2 class="text-xl font-bold text-brand-purple-dark mb-5">ช่องทางการติดต่อ</h2>
+        <ul class="space-y-4">
+          <li class="flex items-center gap-4 bg-white rounded-xl p-4 shadow-sm">
+            <span class="w-11 h-11 rounded-full bg-brand-sky/40 flex items-center justify-center text-brand-purple-dark"><i class="fa-solid fa-envelope"></i></span>
+            <div><p class="text-xs text-slate-500">อีเมล</p><a href="mailto:nattida.example@email.com" class="font-medium hover:text-brand-purple-dark">nattida.example@email.com</a></div>
+          </li>
+          <li class="flex items-center gap-4 bg-white rounded-xl p-4 shadow-sm">
+            <span class="w-11 h-11 rounded-full bg-brand-purple/20 flex items-center justify-center text-brand-purple-dark"><i class="fa-solid fa-phone"></i></span>
+            <div><p class="text-xs text-slate-500">เบอร์โทรศัพท์</p><a href="tel:0812345678" class="font-medium hover:text-brand-purple-dark">081-234-5678</a></div>
+          </li>
+          <li class="flex items-center gap-4 bg-white rounded-xl p-4 shadow-sm">
+            <span class="w-11 h-11 rounded-full bg-brand-sky/40 flex items-center justify-center text-brand-purple-dark"><i class="fa-brands fa-line"></i></span>
+            <div><p class="text-xs text-slate-500">Line ID</p><p class="font-medium">@nattida.s</p></div>
+          </li>
+          <li class="flex items-center gap-4 bg-white rounded-xl p-4 shadow-sm">
+            <span class="w-11 h-11 rounded-full bg-brand-purple/20 flex items-center justify-center text-brand-purple-dark"><i class="fa-brands fa-instagram"></i></span>
+            <div><p class="text-xs text-slate-500">Instagram</p><p class="font-medium">@nattida.portfolio</p></div>
+          </li>
+        </ul>
+
+        <div class="mt-8 bg-white rounded-xl p-5 shadow-sm flex items-center gap-5">
+          <!-- เปลี่ยนเป็นรูป QR Code Line ของคุณ: images/qr-line.png (รูปตัวอย่างนี้สร้างจาก qrserver.com ไม่ใช่ Unsplash เพราะ Unsplash ไม่มีรูป QR ที่สแกนได้จริง) -->
+          <img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https%3A%2F%2Fline.me%2Fti%2Fp%2Fexample&color=6A4BC4&bgcolor=ffffff" alt="QR Code Line" class="w-32 h-32 aspect-square object-cover rounded-lg border border-slate-200">
+          <div>
+            <p class="font-semibold text-slate-800">สแกนเพื่อเพิ่มเพื่อน Line</p>
+            <p class="text-sm text-slate-500 mt-1">หรือค้นหาด้วย Line ID ด้านบน</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ฟอร์ม -->
+      <div class="bg-white rounded-2xl shadow-sm p-6 md:p-8 self-start">
+        <h2 class="text-xl font-bold text-brand-purple-dark mb-5">ส่งข้อความถึงฉัน</h2>
+        <form id="contactForm" class="space-y-4">
+          <div>
+            <label for="name" class="block text-sm font-medium mb-1">ชื่อ</label>
+            <input id="name" type="text" required class="w-full rounded-lg border border-slate-300 px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-brand-purple">
+          </div>
+          <div>
+            <label for="email" class="block text-sm font-medium mb-1">อีเมล</label>
+            <input id="email" type="email" required class="w-full rounded-lg border border-slate-300 px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-brand-purple">
+          </div>
+          <div>
+            <label for="message" class="block text-sm font-medium mb-1">ข้อความ</label>
+            <textarea id="message" rows="5" required class="w-full rounded-lg border border-slate-300 px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-brand-purple"></textarea>
+          </div>
+          <button type="submit" class="w-full py-3 rounded-full bg-brand-purple text-white font-medium hover:bg-brand-purple-dark transition"><i class="fa-solid fa-paper-plane mr-2"></i>ส่งข้อความ</button>
+          <p id="formMsg" class="hidden text-sm text-center text-green-700 bg-green-50 rounded-lg py-2">ส่งข้อความเรียบร้อยแล้ว ขอบคุณค่ะ!</p>
+        </form>
+        <p class="text-xs text-slate-400 mt-4">* ฟอร์มนี้เป็นตัวอย่างฝั่งหน้าเว็บ ยังไม่ส่งข้อมูลจริง หากต้องการรับข้อความ ให้ใช้บริการเช่น Formspree หรือ Google Forms เชื่อมต่อเพิ่มเติม</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER (เหมือนกันทุกหน้า) ===== -->
+  <footer class="bg-gradient-to-r from-brand-purple-dark to-brand-purple text-white mt-auto">
+    <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row items-center justify-between gap-4 text-sm">
+      <p>&copy; 2026 ณัฐธิดา สุขใจ | Student Portfolio</p>
+      <div class="flex gap-4 text-lg">
+        <a href="contact.html" aria-label="อีเมล"><i class="fa-solid fa-envelope"></i></a>
+        <a href="contact.html" aria-label="Line"><i class="fa-brands fa-line"></i></a>
+        <a href="contact.html" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('menuBtn').addEventListener('click', function () {
+      document.getElementById('menu').classList.toggle('hidden');
+    });
+    document.getElementById('contactForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      document.getElementById('formMsg').classList.remove('hidden');
+      this.reset();
+    });
+  </script>
+</body>
+</html>
